@@ -1,5 +1,12 @@
 [
   {
+    "scan_date": "2026-12-14 09:36:13 (Pre-fetched)",
+    "total_stocks": 6994,
+    "vcp_count": 1,
+    "minervini_count": 17,
+    "breakout_count": 2
+  },
+  {
     "scan_date": "2026-12-13 09:06:50 (Pre-fetched)",
     "total_stocks": 6994,
     "vcp_count": 1,
